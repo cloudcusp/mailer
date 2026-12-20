@@ -1,10 +1,16 @@
+
 {
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
   "landingPage": "/wp-admin/plugins.php",
   "login": true,
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
   "steps": [
     {
       "step": "installPlugin",
-      "pluginZipFile": {
+      "pluginData": {
         "resource": "url",
         "url": "https://github.com/cloudcusp/mailer/releases/download/version-2.2.2/a_cloudcusp_mail_free-v2.2.2.zip"
       },
